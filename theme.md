@@ -1,9 +1,10 @@
 # 主题
 
+主题存放在 `themes` 文件夹下
 
-## .Tora
+## toraConfig.js
 
-toraConfig.js 为主题和插件的配置文件,js格式。
+`toraConfig.js` 为主题和插件的配置文件,`js`格式。
 
 范例：
 ``` js
@@ -23,3 +24,14 @@ module.exports = {
 }
 ```
 
+## 入口文件
+
+暴露一个 `InjectionTheme(app)` 函数。
+
+传入一个 `Tora` 对象 详见 [`Tora Object`](./ToraObject.md)。
+
+``` ts
+export function InjectionTheme(app:Tora) {
+  // ...
+}
+```
